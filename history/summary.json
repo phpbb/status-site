@@ -83,17 +83,17 @@
     "url": "https://tracker.phpbb.com",
     "icon": "https://icons.duckduckgo.com/ip3/tracker.phpbb.com.ico",
     "slug": "tracker",
-    "status": "up",
+    "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.97%",
     "uptimeYear": "99.82%",
     "time": 1404,
-    "timeDay": 134,
-    "timeWeek": 263,
-    "timeMonth": 418,
-    "timeYear": 1158,
+    "timeDay": 188,
+    "timeWeek": 260,
+    "timeMonth": 413,
+    "timeYear": 1156,
     "dailyMinutesDown": {
       "2025-12-29": 14,
       "2026-02-03": 14,
@@ -115,7 +115,8 @@
       "2026-10-21": 226,
       "2026-10-30": 4,
       "2026-11-13": 7,
-      "2026-11-14": 4
+      "2026-11-14": 4,
+      "2026-12-09": 0
     }
   },
   {
