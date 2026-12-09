@@ -4,17 +4,17 @@
     "url": "https://www.phpbb.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.phpbb.com.ico",
     "slug": "php-bb-com",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.80%",
-    "time": 3070,
-    "timeDay": 314,
-    "timeWeek": 537,
-    "timeMonth": 597,
-    "timeYear": 3600,
+    "time": 3069,
+    "timeDay": 338,
+    "timeWeek": 520,
+    "timeMonth": 590,
+    "timeYear": 3593,
     "dailyMinutesDown": {
       "2025-12-12": 3,
       "2026-01-14": 7,
@@ -45,7 +45,7 @@
       "2026-11-05": 11,
       "2026-11-06": 52,
       "2026-11-08": 105,
-      "2026-12-09": 0
+      "2026-12-09": 5
     }
   },
   {
