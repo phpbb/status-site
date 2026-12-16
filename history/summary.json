@@ -147,17 +147,17 @@
     "url": "https://blog.phpbb.com",
     "icon": "https://icons.duckduckgo.com/ip3/blog.phpbb.com.ico",
     "slug": "blog",
-    "status": "up",
+    "status": "down",
     "uptime": "99.93%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
     "time": 621,
-    "timeDay": 184,
-    "timeWeek": 430,
-    "timeMonth": 437,
-    "timeYear": 668,
+    "timeDay": 214,
+    "timeWeek": 406,
+    "timeMonth": 430,
+    "timeYear": 666,
     "dailyMinutesDown": {
       "2026-02-17": 27,
       "2026-05-14": 93,
@@ -165,7 +165,8 @@
       "2026-09-15": 14,
       "2026-09-22": 3,
       "2026-10-21": 269,
-      "2026-11-08": 111
+      "2026-11-08": 111,
+      "2026-12-16": 0
     }
   },
   {
